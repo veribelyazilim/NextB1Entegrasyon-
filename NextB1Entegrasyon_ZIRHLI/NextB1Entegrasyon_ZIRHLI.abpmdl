@@ -1,0 +1,87 @@
+{
+  "template": "app",
+  "imports": {
+    "Volo.Abp.LeptonXLiteTheme": {
+      "version": "4.3.6",
+      "isInstalled": true
+    },
+    "Volo.Abp.Account": {
+      "version": "9.3.6",
+      "isInstalled": true,
+      "creationTime": "11/26/2026 15:10:26 +00:00"
+    },
+    "Volo.Abp.OpenIddict": {
+      "version": "9.3.6",
+      "isInstalled": true,
+      "creationTime": "11/26/2026 15:10:26 +00:00"
+    },
+    "Volo.Abp.Identity": {
+      "version": "9.3.6",
+      "isInstalled": true,
+      "creationTime": "11/26/2026 15:10:26 +00:00"
+    },
+    "Volo.Abp.TenantManagement": {
+      "version": "9.3.6",
+      "isInstalled": true,
+      "creationTime": "11/26/2026 15:10:26 +00:00"
+    },
+    "Volo.Abp.SettingManagement": {
+      "version": "9.3.6",
+      "isInstalled": true,
+      "creationTime": "11/26/2026 15:10:26 +00:00"
+    },
+    "Volo.Abp.PermissionManagement": {
+      "version": "9.3.6",
+      "isInstalled": true,
+      "creationTime": "11/26/2026 15:10:26 +00:00"
+    },
+    "Volo.Abp.FeatureManagement": {
+      "version": "9.3.6",
+      "isInstalled": true,
+      "creationTime": "11/26/2026 15:10:26 +00:00"
+    }
+  },
+  "folders": {
+    "items": {
+      "src": {}
+    }
+  },
+  "packages": {
+    "NextB1Entegrasyon_ZIRHLI.Application": {
+      "path": "src/NextB1Entegrasyon_ZIRHLI.Application/NextB1Entegrasyon_ZIRHLI.Application.abppkg",
+      "folder": "src"
+    },
+    "NextB1Entegrasyon_ZIRHLI.Domain.Shared": {
+      "path": "src/NextB1Entegrasyon_ZIRHLI.Domain.Shared/NextB1Entegrasyon_ZIRHLI.Domain.Shared.abppkg",
+      "folder": "src"
+    },
+    "NextB1Entegrasyon_ZIRHLI.Application.Contracts": {
+      "path": "src/NextB1Entegrasyon_ZIRHLI.Application.Contracts/NextB1Entegrasyon_ZIRHLI.Application.Contracts.abppkg",
+      "folder": "src"
+    },
+    "NextB1Entegrasyon_ZIRHLI.HttpApi": {
+      "path": "src/NextB1Entegrasyon_ZIRHLI.HttpApi/NextB1Entegrasyon_ZIRHLI.HttpApi.abppkg",
+      "folder": "src"
+    },
+    "NextB1Entegrasyon_ZIRHLI.HttpApi.Client": {
+      "path": "src/NextB1Entegrasyon_ZIRHLI.HttpApi.Client/NextB1Entegrasyon_ZIRHLI.HttpApi.Client.abppkg",
+      "folder": "src"
+    },
+    "NextB1Entegrasyon_ZIRHLI.EntityFrameworkCore": {
+      "path": "src/NextB1Entegrasyon_ZIRHLI.EntityFrameworkCore/NextB1Entegrasyon_ZIRHLI.EntityFrameworkCore.abppkg",
+      "folder": "src"
+    },
+    "NextB1Entegrasyon_ZIRHLI.DbMigrator": {
+      "path": "src/NextB1Entegrasyon_ZIRHLI.DbMigrator/NextB1Entegrasyon_ZIRHLI.DbMigrator.abppkg",
+      "folder": "src"
+    },
+    "NextB1Entegrasyon_ZIRHLI.HttpApi.Host": {
+      "path": "src/NextB1Entegrasyon_ZIRHLI.HttpApi.Host/NextB1Entegrasyon_ZIRHLI.HttpApi.Host.abppkg",
+      "folder": "src"
+    },
+    "NextB1Entegrasyon_ZIRHLI.Domain": {
+      "path": "src/NextB1Entegrasyon_ZIRHLI.Domain/NextB1Entegrasyon_ZIRHLI.Domain.abppkg",
+      "folder": "src"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+# Repo kökü: Visual Studio ve derleme çıktıları.
+# Projelere özel kurallar her proje klasöründeki .gitignore'da.
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+
+# Deploy paketleri ve sunucu yedekleri (Deploy\deploy.ps1)
+artifacts/
+
+# Gerçek şifreler: her makinede/sunucuda elle oluşturulur, repoya girmez.
+appsettings.secrets.json

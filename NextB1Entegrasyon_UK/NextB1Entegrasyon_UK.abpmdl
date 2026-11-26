@@ -1,0 +1,87 @@
+{
+  "template": "app",
+  "imports": {
+    "Volo.Abp.LeptonXLiteTheme": {
+      "version": "4.3.6",
+      "isInstalled": true
+    },
+    "Volo.Abp.Account": {
+      "version": "9.3.6",
+      "isInstalled": true,
+      "creationTime": "11/26/2026 15:10:04 +00:00"
+    },
+    "Volo.Abp.OpenIddict": {
+      "version": "9.3.6",
+      "isInstalled": true,
+      "creationTime": "11/26/2026 15:10:04 +00:00"
+    },
+    "Volo.Abp.Identity": {
+      "version": "9.3.6",
+      "isInstalled": true,
+      "creationTime": "11/26/2026 15:10:04 +00:00"
+    },
+    "Volo.Abp.TenantManagement": {
+      "version": "9.3.6",
+      "isInstalled": true,
+      "creationTime": "11/26/2026 15:10:04 +00:00"
+    },
+    "Volo.Abp.SettingManagement": {
+      "version": "9.3.6",
+      "isInstalled": true,
+      "creationTime": "11/26/2026 15:10:04 +00:00"
+    },
+    "Volo.Abp.PermissionManagement": {
+      "version": "9.3.6",
+      "isInstalled": true,
+      "creationTime": "11/26/2026 15:10:04 +00:00"
+    },
+    "Volo.Abp.FeatureManagement": {
+      "version": "9.3.6",
+      "isInstalled": true,
+      "creationTime": "11/26/2026 15:10:04 +00:00"
+    }
+  },
+  "folders": {
+    "items": {
+      "src": {}
+    }
+  },
+  "packages": {
+    "NextB1Entegrasyon_UK.Application": {
+      "path": "src/NextB1Entegrasyon_UK.Application/NextB1Entegrasyon_UK.Application.abppkg",
+      "folder": "src"
+    },
+    "NextB1Entegrasyon_UK.Domain.Shared": {
+      "path": "src/NextB1Entegrasyon_UK.Domain.Shared/NextB1Entegrasyon_UK.Domain.Shared.abppkg",
+      "folder": "src"
+    },
+    "NextB1Entegrasyon_UK.Application.Contracts": {
+      "path": "src/NextB1Entegrasyon_UK.Application.Contracts/NextB1Entegrasyon_UK.Application.Contracts.abppkg",
+      "folder": "src"
+    },
+    "NextB1Entegrasyon_UK.HttpApi": {
+      "path": "src/NextB1Entegrasyon_UK.HttpApi/NextB1Entegrasyon_UK.HttpApi.abppkg",
+      "folder": "src"
+    },
+    "NextB1Entegrasyon_UK.HttpApi.Client": {
+      "path": "src/NextB1Entegrasyon_UK.HttpApi.Client/NextB1Entegrasyon_UK.HttpApi.Client.abppkg",
+      "folder": "src"
+    },
+    "NextB1Entegrasyon_UK.EntityFrameworkCore": {
+      "path": "src/NextB1Entegrasyon_UK.EntityFrameworkCore/NextB1Entegrasyon_UK.EntityFrameworkCore.abppkg",
+      "folder": "src"
+    },
+    "NextB1Entegrasyon_UK.DbMigrator": {
+      "path": "src/NextB1Entegrasyon_UK.DbMigrator/NextB1Entegrasyon_UK.DbMigrator.abppkg",
+      "folder": "src"
+    },
+    "NextB1Entegrasyon_UK.HttpApi.Host": {
+      "path": "src/NextB1Entegrasyon_UK.HttpApi.Host/NextB1Entegrasyon_UK.HttpApi.Host.abppkg",
+      "folder": "src"
+    },
+    "NextB1Entegrasyon_UK.Domain": {
+      "path": "src/NextB1Entegrasyon_UK.Domain/NextB1Entegrasyon_UK.Domain.abppkg",
+      "folder": "src"
+    }
+  }
+}

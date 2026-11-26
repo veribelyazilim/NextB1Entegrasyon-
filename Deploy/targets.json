@@ -1,0 +1,40 @@
+{
+  "UK": {
+    "Project": "../NextB1Entegrasyon_UK/src/NextB1Entegrasyon_UK.HttpApi.Host/NextB1Entegrasyon_UK.HttpApi.Host.csproj",
+    "Dll": "NextB1Entegrasyon_UK.HttpApi.Host.dll",
+    "Secrets": "../NextB1Entegrasyon_UK/src/NextB1Entegrasyon_UK.HttpApi.Host/appsettings.secrets.json",
+    "YedekSayisi": 3,
+    "Migrator": {
+      "Project": "../NextB1Entegrasyon_UK/src/NextB1Entegrasyon_UK.DbMigrator/NextB1Entegrasyon_UK.DbMigrator.csproj",
+      "Dll": "NextB1Entegrasyon_UK.DbMigrator.dll",
+      "Secrets": "../NextB1Entegrasyon_UK/src/NextB1Entegrasyon_UK.DbMigrator/appsettings.secrets.json"
+    },
+    "Environments": {
+      "Prod": {
+        "Path": "\\\\172.22.16.163\\c$\\inetpub\\wwwroot\\apiNextB1Entegrasyon_UK",
+        "AspNetEnvironment": "Production",
+        "Url": "https://ukapientegrasyon.nextb1.com",
+        "Ready": true
+      }
+    }
+  },
+  "ZIRHLI": {
+    "Project": "../NextB1Entegrasyon_ZIRHLI/src/NextB1Entegrasyon_ZIRHLI.HttpApi.Host/NextB1Entegrasyon_ZIRHLI.HttpApi.Host.csproj",
+    "Dll": "NextB1Entegrasyon_ZIRHLI.HttpApi.Host.dll",
+    "Secrets": "../NextB1Entegrasyon_ZIRHLI/src/NextB1Entegrasyon_ZIRHLI.HttpApi.Host/appsettings.secrets.json",
+    "YedekSayisi": 3,
+    "Migrator": {
+      "Project": "../NextB1Entegrasyon_ZIRHLI/src/NextB1Entegrasyon_ZIRHLI.DbMigrator/NextB1Entegrasyon_ZIRHLI.DbMigrator.csproj",
+      "Dll": "NextB1Entegrasyon_ZIRHLI.DbMigrator.dll",
+      "Secrets": "../NextB1Entegrasyon_ZIRHLI/src/NextB1Entegrasyon_ZIRHLI.DbMigrator/appsettings.secrets.json"
+    },
+    "Environments": {
+      "Prod": {
+        "Path": "\\\\ZIRHLI_SUNUCU\\c$\\inetpub\\wwwroot\\apiNextB1Entegrasyon_ZIRHLI",
+        "AspNetEnvironment": "Production",
+        "Url": "https://ZIRHLI_ALAN_ADI",
+        "Ready": false
+      }
+    }
+  }
+}

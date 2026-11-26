@@ -1,0 +1,32 @@
+﻿{
+  "applications": {
+    "NextB1Entegrasyon_UK.HttpApi.Host": {
+      "type": "dotnet-project",
+      "launchUrl": "https://localhost:44385",
+      "path": "../../../src/NextB1Entegrasyon_UK.HttpApi.Host/NextB1Entegrasyon_UK.HttpApi.Host.csproj",
+      "kubernetesService": ".*-httpapihost$",
+      "healthCheckEndpoint": "/health-status",
+      "healthUiEndpoint": "/health-ui",
+      "execution": {
+        "order": 4
+      }
+    }
+  },
+  "containers": {
+    "serviceName": "NextB1Entegrasyon_UK-Containers",
+  },
+  "tasks":{
+    "Initialize Solution":{
+    "type": "cli",
+    "runOnSolutionOpen": true,
+    "startCommand": "etc/scripts/initialize-solution.ps1",
+    "workingDirectory": "../../../"
+    },
+    "Migrate Database":{
+    "type": "cli",
+    "runOnSolutionOpen": false,
+    "startCommand": "etc/scripts/migrate-database.ps1",
+    "workingDirectory": "../../../"
+    }
+  }
+}
